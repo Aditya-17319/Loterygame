@@ -1,0 +1,8 @@
+.Ticket{
+    border:1px solid pink;
+    color:black;
+    border-radius:14px;
+    width:250px;
+    margin:50px auto;
+     box-shadow: 5px 5px 10px gray;
+}
